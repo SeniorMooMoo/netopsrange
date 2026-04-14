@@ -1,0 +1,1 @@
+Read docs/superpowers/specs/2026-04-13-netops-range-poc-design.md and docs/FUTURE-FEATURES.md. The spec is approved. Use the superpowers writing-plans skill to produce the implementation plan for the POC. Don't write any code yet — plan only, for my review.
